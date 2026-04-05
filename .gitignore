@@ -1,0 +1,22 @@
+node_modules/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# SQLite files
+*.db
+
+# Coverage
+coverage/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+*.swp
+
+# Tests temp
+/tmp/
